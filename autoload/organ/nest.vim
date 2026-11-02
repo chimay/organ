@@ -124,7 +124,7 @@ fun! organ#nest#speed (key, mode = 'normal')
 	" ------ elsewhere
 	" ---- mapped key
 	let maparg = organ#centre#mapstore(keytrans, mode)
-	if ! empty(maparg)
+	if ! empty(maparg) && has_key(maparg, 'rhs')
 		let rhs = maparg.rhs
 		let rhs = organ#utils#reverse_keytrans(rhs)
 		if v:count > 0

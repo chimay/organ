@@ -40,6 +40,18 @@ let s:philosophy = [
 \ ]
 lockvar! s:philosophy
 
+" ---- nature
+
+if exists('s:nature')
+unlockvar! s:nature
+endif
+let s:nature = [
+	\ [ 'linear B tree'       , '𐂷'  ],
+	\ [ 'Phaistos disc tree'  , '𐇲'  ],
+	\ [ 'Kangxi radical tree' , '⽊' ],
+	\ ]
+lockvar! s:nature
+
 " ---- cosmos
 
 if exists('s:cosmos')
@@ -508,6 +520,7 @@ if exists('s:lists')
 endif
 let s:lists = [
 	\ 'philosophy',
+	\ 'nature',
 	\ 'cosmos',
 	\ 'weather',
 	\ 'alchemy',
